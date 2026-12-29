@@ -335,7 +335,7 @@ export default function MangiBultaunPage() {
 
       {/* Footer */}
       <footer className="border-t border-zinc-800 py-8 text-center text-sm text-zinc-500">
-        <p>© {new Date().getFullYear()} MangiBultaun Aerial Photography • Morobe Province, Papua New Guinea</p>
+        <p>© 2026 MangiBultaun Aerial Photography • Morobe Province, Papua New Guinea</p> 
       </footer>
 
       {/* Lightbox Modal */}
